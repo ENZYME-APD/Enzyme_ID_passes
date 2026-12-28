@@ -57,3 +57,4 @@ It exports Material, Object and Layer ID passes, a world-space normals pass and 
 | Enzyme Clipping Manager | [Enzyme-Clipping-Manager](https://github.com/ENZYME-APD/Enzyme-Clipping-Manager) | 0.1.0-beta.8 |
 | Enzyme Align View | [Enzyme-Align-View](https://github.com/ENZYME-APD/Enzyme-Align-View) | 0.1.1 |
 | Enzyme ID Passes | [Enzyme_ID_passes](https://github.com/ENZYME-APD/Enzyme_ID_passes) | 0.2.2 |
+| UserText DB | [UserTextDB](https://github.com/ENZYME-APD/UserTextDB) | 1.2.0-beta (package `RhinoUserTextDatabase`; older setup with manual releases, see its HANDOVER.md) |
